@@ -43,7 +43,7 @@ Avoid committing secrets. If a component needs credentials, reference a Kubernet
 
 Keep namespaces explicit and app-scoped.
 
-Set resource requests/limits for anything that can get greedy (Jupyter, ML services, etc.).
+Set resource requests/limits for resource-intensive workloads, including storage services.
 
 ## License
 
